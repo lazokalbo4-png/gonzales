@@ -1,0 +1,41 @@
+header{
+		display: flex;
+	    flex-direction:column;
+		align-items:center;	
+		background-color:black;
+		color:white;
+}
+
+
+	
+a{
+		border:3px solid black;
+		background-color:black;
+		text-decoration:none;
+		color:white;
+}
+
+	
+.container{
+		display: flex;
+		flex-direction: row;
+		justify-content:space-around;
+}
+
+	
+img{	
+		border:2px solid black;
+		height:100px;
+		width:100px;
+		border-radius:5px;
+}
+	
+.card{
+		border:5px solid black;
+		padding:50PX;
+		background-color: gray;
+		border-radius:20px;
+}
+body{		
+	background-image: url('https://th.bing.com/th?q=Goku+Sketches&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&pid=InlineBlock&rm=3&mkt=en-PH&cc=PH&setlang=en&adlt=moderate&t=1&mw=247');
+}
